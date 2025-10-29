@@ -82,7 +82,7 @@ This project analyzes pizza sales data to uncover key insights into customer pre
    * Follow the analysis step-by-step
 4. **View Presentation:**
 
-   * Open the Gamma presentation link included in the repo or documentation
+   * Open the Gamma presentation link : https://gamma.app/docs/Pizza-Sales-Analysis-2015-6y92f0r77q2q6ff?mode=present#card-1pkv58esuwxnblc
 
 ---
 
